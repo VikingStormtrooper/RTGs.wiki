@@ -1,4 +1,3 @@
-Welcome to the RTGs wiki!
 Here you will find information about the RTGs included in this mod.
 
 # The science behind RTGs
@@ -7,16 +6,16 @@ Here you will find information about the RTGs included in this mod.
 
 [MMRTG](https://github.com/VikingStormtrooper/RTGs/wiki/MMRTG/)
 
-GPHS
+[GPHS](https://github.com/VikingStormtrooper/RTGs/wiki/GPHS/)
 
-ASRG
+[ASRG](https://github.com/VikingStormtrooper/RTGs/wiki/ASRG/)
 
-MHW
+[MHW](https://github.com/VikingStormtrooper/RTGs/wiki/MHW/)
 
-SNAP-3B
+[SNAP-3B](https://github.com/VikingStormtrooper/RTGs/wiki/MMRTG/)
 
-SNAP-9A
+[SNAP-9A](https://github.com/VikingStormtrooper/RTGs/wiki/MMRTG/)
 
-SNAP-19
+[SNAP-19](https://github.com/VikingStormtrooper/RTGs/wiki/MMRTG/)
 
-SNAP-27
+[SNAP-27](https://github.com/VikingStormtrooper/RTGs/wiki/MMRTG/)
