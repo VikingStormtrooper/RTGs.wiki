@@ -26,3 +26,4 @@ Here you will find information about the RTGs included in this mod.
 
 # Using RTGs in Kerbal Space Program
 
+[KSP guide](https://github.com/VikingStormtrooper/RTGs/wiki/KSP-guide/)
