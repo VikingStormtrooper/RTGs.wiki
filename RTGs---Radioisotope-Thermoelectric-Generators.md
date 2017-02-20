@@ -4,7 +4,11 @@ Here you will find information about the RTGs included in this mod.
 
 [Radioactive decay and half-life](https://github.com/VikingStormtrooper/RTGs/wiki/Radioactive-decay-and-half-life/)
 
+[Isotopes for RTGs](https://github.com/VikingStormtrooper/RTGs/wiki/Isotopes-for-RTGs/)
+
 [Thermocouples and Seebeck effect](https://github.com/VikingStormtrooper/RTGs/wiki/Thermocouples-and-Seebeck-effect/)
+
+[Stirling cycle](https://github.com/VikingStormtrooper/RTGs/wiki/Stirling-cycle/)
 
 # Featured RTGs
 
