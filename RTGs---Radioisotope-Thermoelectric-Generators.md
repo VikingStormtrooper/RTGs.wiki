@@ -23,3 +23,6 @@ Here you will find information about the RTGs included in this mod.
 [SNAP-19](https://github.com/VikingStormtrooper/RTGs/wiki/SNAP-19/)
 
 [SNAP-27](https://github.com/VikingStormtrooper/RTGs/wiki/SNAP-27/)
+
+# Using RTGs in Kerbal Space Program
+
