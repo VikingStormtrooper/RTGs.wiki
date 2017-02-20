@@ -5,7 +5,7 @@ Here you will find information about the RTGs included in this mod.
 
 # Featured RTGs
 
-MMRTG
+[MMRTG](https://github.com/VikingStormtrooper/RTGs/wiki/MMRTG/)
 
 GPHS
 
