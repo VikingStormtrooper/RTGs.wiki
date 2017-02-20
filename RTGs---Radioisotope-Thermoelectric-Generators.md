@@ -4,6 +4,8 @@ Here you will find information about the RTGs included in this mod.
 
 [Radioactive decay and half-life](https://github.com/VikingStormtrooper/RTGs/wiki/Radioactive-decay-and-half-life/)
 
+[Thermocouples and Seebeck effect](https://github.com/VikingStormtrooper/RTGs/wiki/Thermocouples-and-Seebeck-effect/)
+
 # Featured RTGs
 
 [MMRTG](https://github.com/VikingStormtrooper/RTGs/wiki/MMRTG/)
