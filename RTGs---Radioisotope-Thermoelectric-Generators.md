@@ -2,6 +2,8 @@ Here you will find information about the RTGs included in this mod.
 
 # The science behind RTGs
 
+[Radioactive decay and half-life](https://github.com/VikingStormtrooper/RTGs/wiki/Radioactive-decay-and-half-life/)
+
 # Featured RTGs
 
 [MMRTG](https://github.com/VikingStormtrooper/RTGs/wiki/MMRTG/)
